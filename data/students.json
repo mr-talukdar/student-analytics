@@ -1,0 +1,63 @@
+[
+  {
+    "student_id": "STU-101",
+    "name": "Aarav Sharma",
+    "department": "Computer Science",
+    "attendance_pct": 92.5,
+    "scores": {
+      "algorithms": 88.0,
+      "databases": 91.5,
+      "operating_systems": 84.0
+    }
+  },
+  {
+    "student_id": "STU-102",
+    "name": "Ananya Das",
+    "department": "Computer Science",
+    "attendance_pct": 96.0,
+    "scores": {
+      "algorithms": 95.0,
+      "databases": 98.0,
+      "operating_systems": 94.5
+    }
+  },
+  {
+    "student_id": "STU-103",
+    "name": "Rohan Verma",
+    "department": "Electronics",
+    "attendance_pct": 68.0,
+    "scores": {
+      "circuits": 54.0,
+      "signals": 49.5,
+      "embedded_systems": 61.0
+    }
+  },
+  {
+    "student_id": "STU-104",
+    "name": "Priya Nair",
+    "department": "Data Science",
+    "attendance_pct": 85.0,
+    "scores": {
+      "statistics": 100.0,
+      "linear_algebra": 89.0,
+      "python_programming": 92.0
+    }
+  },
+  {
+    "student_id": "STU-105",
+    "name": "Kabir Sen",
+    "department": "Electronics",
+    "attendance_pct": 74.5,
+    "scores": {
+      "circuits": 0.0,
+      "signals": 72.0
+    }
+  },
+  {
+    "student_id": "STU-106",
+    "name": "Meera Iyer",
+    "department": "Data Science",
+    "attendance_pct": 81.0,
+    "scores": {}
+  }
+]

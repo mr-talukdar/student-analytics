@@ -1,0 +1,37 @@
+#Virtual environments
+
+.venv/
+venv/
+env/
+
+#Python bytecode & caches
+
+pycache/
+*.py[cod]
+*$py.class
+
+#Packaging & distribution builds
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+#Testing & static analysis caches
+
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+#Generated CLI reports (keep directory structure via .gitkeep if desired)
+
+output/*.json
+
+#IDE & OS metadata
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,24 @@
+{
+  "total_marks": {
+    "Aarav Sharma": 263.5,
+    "Ananya Das": 287.5,
+    "Rohan Verma": 164.5,
+    "Priya Nair": 281.0,
+    "Kabir Sen": 72.0
+  },
+  "individual_gpa": {
+    "Aarav Sharma": 87.83,
+    "Ananya Das": 95.83,
+    "Rohan Verma": 54.83,
+    "Priya Nair": 93.67,
+    "Kabir Sen": 36.0
+  },
+  "cohort_average": 61.35999999999999,
+  "top_performer": {
+    "Ananya Das": 95.83
+  },
+  "low_attendance": [
+    "Rohan Verma",
+    "Kabir Sen"
+  ]
+}
