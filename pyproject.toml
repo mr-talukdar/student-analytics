@@ -8,7 +8,9 @@ version = "0.1.0"
 description = "Student Performance Analytics CLI"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "pydantic>=2.0",
+]
 
 # Maps the CLI command `student-analytics` -> `main.py` -> `main()` function
 [project.scripts]
@@ -21,3 +23,4 @@ packages = ["src/student_analytics"]
 # Tells pytest where to find your code when running tests
 [tool.pytest.ini_options]
 pythonpath = ["src"]
+

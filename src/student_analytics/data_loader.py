@@ -1,29 +1,24 @@
-import json
-from dataclasses import dataclass
 from pathlib import Path
+from typing import Annotated
+
+from pydantic import BaseModel, Field, TypeAdapter
+
+Score = Annotated[float, Field(ge=0.0, le=100.0)]
 
 
-@dataclass
-class Student:
-    student_id: str
-    name: str
-    department: str
-    attendance_pct: float
-    scores: dict[str, float]
+class Student(BaseModel):
+    student_id: str = Field(min_length=1)
+    name: str = Field(min_length=1)
+    department: str = Field(min_length=1)
+    attendance_pct: float = Field(ge=0.0, le=100.0)
+    scores: dict[str, Score] = Field(default_factory=dict)
+
+
+STUDENT_TYPE_VALIDATOR = TypeAdapter(list[Student])
 
 
 def load_data(path: Path) -> list[Student]:
 
-    students_raw_data = json.loads(path.read_text("utf-8"))
-
-    students = [
-        Student(
-            student_id=item["student_id"],
-            name=item["name"],
-            department=item["department"],
-            attendance_pct=item["attendance_pct"],
-            scores=item["scores"],
-        )
-        for item in students_raw_data
-    ]
+    # students = [Student.model_validate(student) for student in students_raw_data]
+    students = STUDENT_TYPE_VALIDATOR.validate_json(path.read_text("utf-8"))
     return students

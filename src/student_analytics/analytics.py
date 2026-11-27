@@ -12,7 +12,7 @@ class Report:
     top_performer: dict[str, float]
 
 
-def get_analytics(students: list[Student]) -> Report:
+def get_analytics(students: list[Student], threshold: float = 80.0) -> Report:
 
     total_marks: dict[str, float] = {}
     individual_gpa: dict[str, float] = {}
@@ -20,7 +20,7 @@ def get_analytics(students: list[Student]) -> Report:
     top_performer: dict[str, float] = {}
 
     for student in students:
-        if student.attendance_pct < 80:
+        if student.attendance_pct < threshold:
             low_attendance.append(student.name)
 
         if not student.scores or sum(student.scores.values()) == 0:

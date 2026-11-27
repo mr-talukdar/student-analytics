@@ -32,7 +32,9 @@ def sample_cohort() -> list[Student]:
 
 
 def test_get_analytics_valid_cohort(sample_cohort: list[Student]) -> None:
-    test_report = get_analytics(sample_cohort)
+    test_report = get_analytics(
+        sample_cohort,
+    )
 
     assert test_report.low_attendance == ["Rohan", "Meera"]
     assert test_report.total_marks == {"Aarav": 180, "Rohan": 140}
